@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>successresult</title>
+</head>
+<body>
+
+    <h1>Result</h1>
+    <p> your Score is {{result.score}} and you are {{result.res}}.</p>
+
+    <table border="2">
+       <tr>
+            {% for key, value in result.items() %}
+                <td>{{key}}</td>
+                <td>{{value}}</td>
+            {% endfor %} 
+       </tr>
+    
+</body>
+</html>
